@@ -1,31 +1,7 @@
-<!doctype html><html lang=th><meta charset=utf-8><meta name=viewport content="width=device-width,initial-scale=1"><title>Stack Quest • ยีราฟ 3D</title>
+<!doctype html><html lang=th><meta charset=utf-8><meta name=viewport content="width=device-width,initial-scale=1"><title>Stack Quest • ยีราฟ 3 กอง</title>
 <style>
 *{box-sizing:border-box}body{margin:0;background:#f4f8ef;color:#173f40;font:16px system-ui;text-align:center}main{max-width:850px;margin:auto;padding:14px}header,nav{display:flex;align-items:center;justify-content:center;gap:9px;flex-wrap:wrap}header{justify-content:space-between}strong{letter-spacing:2px;color:#087b65}button,select{background:white;color:inherit;font:inherit;font-weight:650;border:1px solid #cbded4;border-radius:13px;padding:8px 13px;cursor:pointer;box-shadow:0 3px #cbded4}button:hover{filter:brightness(.96)}button:disabled{opacity:.5}h1{font-size:clamp(21px,4vw,30px);margin:17px 0 5px}#field{display:grid;grid-template-columns:repeat(3,1fr);gap:3%;padding:15px 4%;background:linear-gradient(#bfe7fc,#ecfcff 74%,#b7df91 74%,#94cd86);border-radius:25px;margin:14px 0}article{min-width:0}aside{height:106px;display:grid;place-items:center;font-weight:bold}aside svg{height:100px;border:3px solid white;border-radius:10px}section{display:flex;flex-direction:column;gap:3px;border-bottom:9px solid #915c37;padding:5px 3%;margin-bottom:9px;border-radius:6px}section button{padding:0;width:100%;aspect-ratio:2;overflow:hidden;border:1px dashed #61979977;background:#ffffff50;box-shadow:none;border-radius:6px}section svg{display:block;width:100%;height:100%}section .piece{border:1px solid #705438;box-shadow:0 2px #855a3e}.active section{background:#fff4c699;outline:3px dashed #e69026}.active .top{transform:translateY(-6px);outline:3px solid #ffaf2e}#msg{min-height:46px;font-weight:bold}.green,article>button{background:#106b5b;color:white;box-shadow:none;border:none}details,dialog{background:white;border-radius:18px;padding:16px;margin:16px auto;border:0;line-height:1.8}dialog{margin:auto;color:inherit;max-width:94%}dialog::backdrop{background:#12374699}summary{cursor:pointer}#log{max-height:140px;overflow:auto}small{display:block;margin-top:6px}@media(max-width:540px){body{font-size:14px}main{padding:8px}button,select{padding:7px}#field{padding:10px 2%}aside{height:86px}aside svg{height:80px}}
-body{background:#f7f6ec}
-#field{position:relative;isolation:isolate;background:radial-gradient(circle at 91% 12%,#ffdf80 0 4%,#fff4bd77 4% 5%,transparent 5.2%),radial-gradient(ellipse 80% 36% at 100% 100%,#8fc597 99%,transparent 100%),radial-gradient(ellipse 95% 28% at 10% 100%,#abd692 99%,transparent 100%),linear-gradient(#afe0ed,#fffbe1);box-shadow:inset 0 0 0 1px #26464416}
-aside{margin-bottom:8%;color:#245b64}aside svg{box-shadow:0 4px 12px #12384130}
-section{position:relative;padding:0 10% 0 5%;gap:1px;border:none;margin:0 auto 9%;width:94%}
-section:after{content:'';position:absolute;bottom:-3%;left:1%;width:98%;height:7%;background:#ffde9a;transform:skewX(-35deg);border-radius:6px;box-shadow:0 5px #a46637,2px 11px 9px #224b4e44;z-index:-1}
-section button{position:relative;overflow:visible;aspect-ratio:2.05;border-color:#478a8738;background:#ffffff2b}
-section .piece{border:none;background:none;box-shadow:none}
-section button:nth-child(1){z-index:4}section button:nth-child(2){z-index:3}section button:nth-child(3){z-index:2}section button:nth-child(4){z-index:1}
-.block{display:block;position:absolute;inset:0;transform-style:preserve-3d;transform:rotateX(-15deg) rotateY(-17deg);pointer-events:none}
-.block i{display:block;position:absolute;inset:0;border:1px solid #694628;border-radius:4px;background:linear-gradient(105deg,#ffc978,#da8b43);box-shadow:inset 0 0 0 2px #fff4be59;backface-visibility:hidden}
-.block .face{background:#ffcd78;padding:1px;overflow:hidden}
-.block .side{left:100%;width:40%;transform-origin:left;transform:rotateY(90deg);background:repeating-linear-gradient(2deg,#ad6331 0%,#cd853d 15%,#bf7537 18%)}
-.block .lid{top:auto;bottom:100%;height:82%;transform-origin:bottom;transform:rotateX(90deg);background:linear-gradient(#f4b961,#ffe6aa)}
-.active .top{transform:none;outline:none}
-.active .top .block{transform:translateY(-24%) rotateX(-15deg) rotateY(-17deg);animation:pick .23s ease-out}
-.active .top .face{outline:3px solid #ffae18}
-@keyframes pick{from{transform:rotateX(-15deg) rotateY(-17deg)}}
-.active section{outline:0;background:#ffe29338}
-section .flying{z-index:30!important}
-section:has(.flying){z-index:25}
-section .flying .face{outline:0}
-section .flying .block{animation:none}
-#field.busy{pointer-events:none}
-@media(prefers-reduced-motion:reduce){.active .top .block{animation:none}}
-</style><main><header><strong>STACK QUEST  3D</strong><select id="stage" onchange="reset()" aria-label="เลือกด่าน"><option>1 · อย่างน้อย 5 ครั้ง</option><option>2 · อย่างน้อย 6 ครั้ง</option><option>3 · อย่างน้อย 7 ครั้ง</option><option>4 · อย่างน้อย 8 ครั้ง</option><option selected>5 · อย่างน้อย 9 ครั้ง</option></select><button onclick="reset()">↻ เริ่มใหม่</button></header>
+</style><main><header><strong>STACK QUEST</strong><select id="stage" onchange="reset()" aria-label="เลือกด่าน"><option>1 · อย่างน้อย 5 ครั้ง</option><option>2 · อย่างน้อย 6 ครั้ง</option><option>3 · อย่างน้อย 7 ครั้ง</option><option>4 · อย่างน้อย 8 ครั้ง</option><option selected>5 · อย่างน้อย 9 ครั้ง</option></select><button onclick="reset()">↻ เริ่มใหม่</button></header>
 <h1 id="title"></h1><div>แตะชิ้นบนสุด แล้วแตะกองปลายทาง • กองละไม่เกิน 4 ชิ้น</div>
 <p>เวลา <b id="timer">00:00</b>　 ย้าย <b id="count">0</b> ครั้ง</p>
 <div id="field"></div><div id="msg" role=status></div>
@@ -40,25 +16,12 @@ function img(x,full=false){return `<svg viewBox="0 ${full?0:x%4*100} 200 ${full?
 let s,level,goal,sel,historyList,begin,done,mute=false,ctx;
 function reset(){el('win').close();level=el('stage').selectedIndex;s=starts[level].slice();goal=goals[level];sel=-1;historyList=[];begin=0;done=false;el('award').hidden=true;el('tip').disabled=false;el('msg').hidden=false;el('timer').textContent='00:00';el('title').textContent='ต่อภาพยีราฟที่กองซ้าย A';say('เริ่มจากกองกลาง B • ใช้กองขวา C พักบล็อก');draw()}
 function say(t){el('msg').textContent=t}
-function draw(){if(busy)return;el('count').textContent=historyList.length;el('back').disabled=!historyList.length||done;el('field').innerHTML=s.map((a,i)=>`<article class="${sel===i?'active':''}"><aside>${goal[i]?img(+goal[i][0],true):i===1?'กองเริ่มต้น':'กองพัก'}</aside><section>${[3,2,1,0].map(j=>`<button aria-label="กอง ${letters[i]} ชั้น ${j+1}" class="${a[j]?'piece':''} ${j===a.length-1?'top':''}" onclick="choose(${i},${j})">${a[j]?'<span class="block"><i class="lid"></i><i class="side"></i><i class="face">'+img(+a[j])+'</i></span>':''}</button>`).join('')}</section><button onclick="choose(${i})">กอง ${letters[i]}</button><small>${el('teach').open?'Top = '+(a.length-1):a.length+' / 4'}</small></article>`).join('');el('peek').innerHTML=s.map((a,i)=>`<button onclick="say('Peek ${letters[i]} → ${a?part(a.at(-1)):'กองว่าง'}')">Peek ${letters[i]}</button>`).join(' ');el('log').innerHTML=historyList.map(([a,i,k],n)=>`${n+1}. ${letters[i]}.Pop() → ${part(a[i].at(-1))} → ${letters[k]}.Push(x)`).reverse().join('<br>')}
+function draw(){el('count').textContent=historyList.length;el('back').disabled=!historyList.length||done;el('field').innerHTML=s.map((a,i)=>`<article class="${sel===i?'active':''}"><aside>${goal[i]?img(+goal[i][0],true):i===1?'กองเริ่มต้น':'กองพัก'}</aside><section>${[3,2,1,0].map(j=>`<button aria-label="กอง ${letters[i]} ชั้น ${j+1}" class="${a[j]?'piece':''} ${j===a.length-1?'top':''}" onclick="choose(${i},${j})">${a[j]?img(+a[j]):''}</button>`).join('')}</section><button onclick="choose(${i})">กอง ${letters[i]}</button><small>${el('teach').open?'Top = '+(a.length-1):a.length+' / 4'}</small></article>`).join('');el('peek').innerHTML=s.map((a,i)=>`<button onclick="say('Peek ${letters[i]} → ${a?part(a.at(-1)):'กองว่าง'}')">Peek ${letters[i]}</button>`).join(' ');el('log').innerHTML=historyList.map(([a,i,k],n)=>`${n+1}. ${letters[i]}.Pop() → ${part(a[i].at(-1))} → ${letters[k]}.Push(x)`).reverse().join('<br>')}
 function part(x){return 'ยีราฟ'+' ส่วนที่ '+(x%4+1)+' จากบน'}
 function move(a,i,k){let b=a.slice();b[k]+=b[i].at(-1);b[i]=b[i].slice(0,-1);return b}
-let busy=false;
-async function glide(from,to){
-const rails=[...document.querySelectorAll('#field section')],item=rails[from].querySelector('.top'),block=item.querySelector('.block'),dest=rails[to].children[3-s[to].length];
-const a=item.getBoundingClientRect(),b=dest.getBoundingClientRect(),dx=b.left-a.left,dy=b.top-a.top,h=rails[from].getBoundingClientRect().top-a.top-a.height*1.12;
-const frame=(x,y,r,offset)=>({transform:'translate3d('+x+'px,'+y+'px,0) rotateX(-15deg) rotateY('+r+'deg)',offset,easing:'ease-in-out'});
-const start=getComputedStyle(block).transform;
-item.classList.add('flying');busy=true;el('field').classList.add('busy');
-const controls=[...document.querySelectorAll('header button,header select,#back,#tip')].filter(b=>!b.disabled);
-controls.forEach(b=>b.disabled=true);
-try{
-if(block.animate)await block.animate([{transform:start,offset:0,easing:'ease-in-out'},frame(0,h,-17,.29),frame(dx*.5,h-a.height*.09,-27,.49),frame(dx,h,-17,.67),frame(dx,dy,-17,.91),frame(dx,dy-3,-17,.96),frame(dx,dy,-17,1)],{duration:matchMedia('(prefers-reduced-motion: reduce)').matches?100:1050,fill:'forwards'}).finished
-}finally{busy=false;controls.forEach(b=>b.disabled=false);el('field').classList.remove('busy')}
-}
-async function choose(i,j){if(done||busy)return;let a=s[i];if(sel<0){if(!a)return say('กองว่าง หยิบไม่ได้');if(j!==undefined&&j<a.length-1)return say('ต้องหยิบชิ้นบนออกก่อน');sel=i;begin ||= Date.now();say('เลือกกองปลายทาง หรือแตะกองเดิมเพื่อยกเลิก')}
+function choose(i,j){if(done)return;let a=s[i];if(sel<0){if(!a)return say('กองว่าง หยิบไม่ได้');if(j!==undefined&&j<a.length-1)return say('ต้องหยิบชิ้นบนออกก่อน');sel=i;begin ||= Date.now();say('เลือกกองปลายทาง หรือแตะกองเดิมเพื่อยกเลิก')}
 else if(sel===i){sel=-1;say('ยกเลิกแล้ว')}
-else{if(a.length===4)return say('กองเต็มแล้ว เลือกกองอื่น');say('กำลังย้ายจาก '+letters[sel]+' ไป '+letters[i]);await glide(sel,i);historyList.push([s,sel,i]);s=move(s,sel,i);say('ย้ายจาก '+letters[sel]+' ไป '+letters[i]);sel=-1;done=String(s)===String(goal);if(done){tick();el('score').textContent=historyList.length+' ครั้ง • '+el('timer').textContent;el('reply').textContent='';el('next').hidden=true;el('next').textContent=level===4?'กลับด่าน 1':'ด่านต่อไป';el('advance').textContent=el('next').textContent;el('msg').hidden=true;el('tip').disabled=true;el('points').textContent=points(historyList.length,level+5)+' / 100 คะแนน';el('summary').textContent='ด่าน '+(level+1)+' • ย้าย '+el('score').textContent;el('award').hidden=false}}
+else{if(a.length===4)return say('กองเต็มแล้ว เลือกกองอื่น');historyList.push([s,sel,i]);s=move(s,sel,i);say('ย้ายจาก '+letters[sel]+' ไป '+letters[i]);sel=-1;done=String(s)===String(goal);if(done){tick();el('score').textContent=historyList.length+' ครั้ง • '+el('timer').textContent;el('reply').textContent='';el('next').hidden=true;el('next').textContent=level===4?'กลับด่าน 1':'ด่านต่อไป';el('advance').textContent=el('next').textContent;el('msg').hidden=true;el('tip').disabled=true;el('points').textContent=points(historyList.length,level+5)+' / 100 คะแนน';el('summary').textContent='ด่าน '+(level+1)+' • ย้าย '+el('score').textContent;el('award').hidden=false}}
 draw();if(!mute&&window.AudioContext){ctx ||= new AudioContext();let o=ctx.createOscillator(),g=ctx.createGain();o.connect(g);g.connect(ctx.destination);g.gain.value=.04;o.frequency.value=done?990:sel<0?660:440;o.start();o.stop(ctx.currentTime+.09)}}
 function tick(){let t=Math.floor((Date.now()-begin)/1000);el('timer').textContent=[Math.floor(t/60),t%60].map(x=>String(x).padStart(2,'0')).join(':')}
 setInterval(()=>{if(begin&&!done)tick()},300);
